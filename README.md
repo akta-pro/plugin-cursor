@@ -24,22 +24,22 @@ Outputs are compact, filterable and traceable to source, which keeps tool calls 
 | Group | Tools | Plan |
 |---|---|---|
 | Discovery | company_search, industry_search, list_filters, get_filter_values, news_types, account_status | Free on any plan |
-| Company data | company_data, company_data_concise | Any plan; funding_detail and mna_and_investment need Subscription or Enterprise |
+| Company data | company_data, company_data_concise | Any plan; funding_detail and mna_and_investment need a paid plan |
 | Company lists | generate_company_list | Any plan; Pay as you go returns up to 20 companies per call |
 | News | news_signals, news_detail | Any plan |
-| Alternative signals | headcount_trends, website_traffic, job_posts, social_posts, employee_reviews, product_reviews | Subscription or Enterprise |
+| Alternative signals | headcount_trends, website_traffic, job_posts, social_posts, employee_reviews, product_reviews | Any paid plan |
 
 ## Plans
 
-| | Pay as you go | Subscription | Enterprise |
-|---|---|---|---|
-| How to start | Free signup credits, top-ups from $1 | Monthly plan | Contact sales@akta.pro |
-| Company search, profiles, news | ✓ | ✓ | ✓ |
-| News history | 6 months | 1 year | No limit |
-| Company lists | Up to 20 companies per call | Up to 500 | Up to 500 |
-| Funding and M&A detail | Not included (skipped without an error) | Summary (first 3 rounds/deals) | Full history |
-| Alternative signals | Not included | ✓ | ✓ |
-| Rate limit | 25 requests/min | 100 to 300 requests/min | Custom |
+| | Pay as you go | Starter | Build | Growth | Enterprise |
+|---|---|---|---|---|---|
+| How to start | Free signup credits, top-ups from $1 | Monthly plan | Monthly plan | Monthly plan | Contact sales@akta.pro |
+| Company search, profiles, news | ✓ | ✓ | ✓ | ✓ | ✓ |
+| News history | 6 months | 1 year | 1 year | 1 year | No limit |
+| Company lists | Up to 20 companies per call | Up to 500 | Up to 500 | Up to 500 | Up to 500 |
+| Funding and M&A detail | Not included (skipped without an error) | Summary (first 3 rounds/deals) | Summary (first 3 rounds/deals) | Summary (first 3 rounds/deals) | Full history |
+| Alternative signals | Not included | ✓ | ✓ | ✓ | ✓ |
+| Rate limit | 25 requests/min | 100 requests/min | 200 requests/min | 400 requests/min | Custom |
 
 ## Data freshness
 
@@ -55,7 +55,7 @@ Outputs are compact, filterable and traceable to source, which keeps tool calls 
 - Find healthcare CXO appointments in the US from the last 3 months.
 - Show the latest product launches and partnerships for Notion.
 
-**With a Subscription**
+**With a paid plan**
 - Show Ramp's funding history, investors and acquisitions.
 - Find headcount growth by department and website traffic for Coda.
 - Show job posts and LinkedIn posts for Canva.
